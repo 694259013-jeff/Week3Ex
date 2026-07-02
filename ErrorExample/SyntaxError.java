@@ -1,4 +1,4 @@
     void main() {
-        IO.printlm("Hello World");
+        IO.println("Hello World");
        }
 
